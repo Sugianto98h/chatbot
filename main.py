@@ -16,7 +16,7 @@ app.add_middleware(
 )
 
 # ===== CONFIG =====
-ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "sk-ant-MASUKKAN-API-KEY-ANDA-DISINI")
+ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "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")
 ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
 MODEL = "claude-sonnet-4-20250514"
 
